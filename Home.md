@@ -76,5 +76,5 @@
 * [[FOSDEM]]
 
 
-# Dominik Picheta [Nim in Action](https://book.picheta.me)
+### *Dominik Picheta* [Nim in Action](https://book.picheta.me)
 ![обложка книги](NimInAction.png)

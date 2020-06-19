@@ -3,5 +3,5 @@
 https://github.com/Yardanico/nimpylib
 
 ```
-requires "pylib >= 0.1.0"
+requires "pylib >= 0.2.0"
 ```

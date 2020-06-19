@@ -1,3 +1,3 @@
 # `nimly`
 
-[nimly](https://github.com/loloiccl/nimly)
+https://github.com/loloiccl/nimly

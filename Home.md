@@ -76,6 +76,7 @@
   * [[Откуда такие сложности с wiki]]
 * [[FOSDEM]]
 
+#### [A curated list of Nimble packages](https://github.com/nim-lang/Nim/wiki/Curated-Packages)
 
 ### *Dominik Picheta* [Nim in Action](https://book.picheta.me)
 

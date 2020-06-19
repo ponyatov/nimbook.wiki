@@ -11,3 +11,9 @@
   * никто не понимает, как работает этот саманный замок
 * разработчик ушёл (на пенсию), всё пропало
   * [COBOL](https://hackaday.com/2020/04/20/cobol-isnt-the-issue-a-misinterpreted-crisis/)
+
+## ссылки
+
+* DOSDEM'20 [Stories from BIND9 refactoring Dealing with code that can drink legally](https://www.youtube.com/watch?v=JQXCijwvt-A)
+
+

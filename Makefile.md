@@ -10,7 +10,9 @@ target: source1 source2 source3
 <tab>command
 ```
 
-#### подстановки имён файлов из правила
+#### подстановки имён файлов из правила (автоматические переменные)
+
+https://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html
 
 |||
 |-|-|

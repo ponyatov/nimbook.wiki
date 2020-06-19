@@ -74,3 +74,7 @@
   * [[Авторы]]
   * [[Откуда такие сложности с wiki]]
 * [[FOSDEM]]
+
+
+# Dominik Picheta [Nim in Action](https://book.picheta.me)
+![обложка книги](NimInAction.png)

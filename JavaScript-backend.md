@@ -56,3 +56,14 @@ when isMainModule:
 ~$ nim js -o: calculator.js src/calculator.nim
 ```
 и откройте `host.html` в браузере. Если браузер поддерживает JavaScript, вы должны увидеть значение 10 в консоли браузера. Используйте модуль [[dom]] для конкретных процессов запросов и модификации DOM или посмотрите на модуль [[karax]] для разработки браузерных одностраничных приложений.
+
+```make
+# Makefile
+
+.PHONY: all
+all: calculator.js
+
+%.js: src/%.nim Makefile
+	nimpretty --indent:2 $<
+	nim js -o:$@ $<
+```

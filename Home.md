@@ -26,6 +26,7 @@
   * [[sqlite]]
   * [[PostgreSQL]]
   * [[ODBC]]
+  * [[GraphQL]]
 * [[GUI]]: графический интерфейс пользователя
   * [[NiGui]]
   * [[NimboVision]] под ncurses/X11/GDI

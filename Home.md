@@ -31,6 +31,7 @@
   * [[NiGui]]
   * [[NimboVision]] под ncurses/X11/GDI
 * [[Реализация IDE]]
+  * [[библиотеки редакторов для JS]]
 * [[Интеграция]]
   * [[Python]]
     * [[Django]]

@@ -41,3 +41,18 @@ function addTwoIntegers(a, b)
 <script type="text/javascript" src="calculator.js"></script>
 </body></html>
 ```
+
+Создайте файл `src/calculator.nim` со следующим содержимым:
+
+```nim
+proc addTwoIntegers(a, b: int): int {.importc.}
+
+when isMainModule:
+  echo addTwoIntegers(3, 7)
+```
+
+Скомпилируйте код Nim для JavaScript с помощью
+```sh
+~$ nim js -o: calculator.js src/calculator.nim
+```
+и откройте `host.html` в браузере. Если браузер поддерживает JavaScript, вы должны увидеть значение 10 в консоли браузера. Используйте модуль [[dom]] для конкретных процессов запросов и модификации DOM или посмотрите на модуль [[karax]] для разработки браузерных одностраничных приложений.

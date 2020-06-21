@@ -7,8 +7,8 @@
 |Linux kernel|3.4.67|
 |RAM|1|
 |ROM|16|
-|BT|v|
-|WiFi|v|
+|BT|4.0+HS|
+|WiFi|802.11b/g/n|
 |GPS|v|
 |GSM|2G, 3G|
 |Camera|8Mp|

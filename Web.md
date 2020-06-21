@@ -2,4 +2,5 @@
 
 * [Write a simple Web Framework in Nim language from scratch](https://dev.to/xflywind/write-a-simple-web-framework-in-nim-language-from-scratch-ma0)
 
+## [[рендер web-шаблонов]]
 ## [[jester]]

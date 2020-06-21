@@ -87,7 +87,8 @@
   * [[Авторы]]
   * [[Откуда такие сложности с wiki]]
   * [[GFM]] GitHub Flavoured Markdown
-* [[FOSDEM]]
+* [[NimConf]] конференции по языку
+  * [[FOSDEM]]
 
 #### [A curated list of Nimble packages](https://github.com/nim-lang/Nim/wiki/Curated-Packages)
 

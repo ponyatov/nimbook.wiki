@@ -8,4 +8,4 @@
   * [[Mediatek MT6582]]
 
 * Huawei
-  * [[HolU19]] Honor 3C Lite Black | [[Mediatek MT6582]]
+  * [[Hol-U19]] Honor 3C Lite Black | [[Mediatek MT6582]]

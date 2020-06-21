@@ -7,5 +7,5 @@ Nim LLVM -- отдельный форк транслятора Nim, предос
 ```sh
 ~$ git clone -o gh https://github.com/arnetheduck/nlvm.git
 ~$ cd nlvm
-~/nlvm$ 
+~/nlvm$ git submodule update --init
 ```

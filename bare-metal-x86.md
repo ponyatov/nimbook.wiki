@@ -16,3 +16,5 @@ https://github.com/ponyatov/nimos
 ## [[сборка кросс-компилятора i486-elf]]
 ## [[настройка проекта Nim для кросс-компиляции]]
 ## [[multiboot]] загрузчик
+## [[ldscript]]
+## [[VGA]]

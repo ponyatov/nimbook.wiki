@@ -2,6 +2,7 @@
 
 Скрипт описывает распределение памяти и сборку сегментов объектных файлов для GNU ld
 
+`lib/qemu386.ld`
 ```ldscript
 OUTPUT_FORMAT("elf32-i386")
 OUTPUT_ARCH(i386)

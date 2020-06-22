@@ -3,6 +3,7 @@
 * https://apoorvaj.io/hitchhikers-guide-to-the-gdb/
 
 ```make
+QEMU  = $(QEMU_ARCH) $(QEMU_HW) $(QEMU_CPU)
 QEMU += -s -S
 
 .PHONY: emu

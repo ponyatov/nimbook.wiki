@@ -1,3 +1,3 @@
 # Программирование видеоадаптеров VGA/SVGA
 
-* http://www.scs.stanford.edu/17wi-cs140/pintos/specs/freevga/home.htm
+* [Hardware Level VGA and SVGA Video Programming Information Page](http://www.scs.stanford.edu/17wi-cs140/pintos/specs/freevga/home.htm)

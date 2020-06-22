@@ -1,5 +1,6 @@
-#  nimbook
-## книга: Язык программирования Nim
+# Язык программирования Nim
+
+https://github.com/ponyatov/nimbook/wiki
 
 ```
 (c) <authors> 2020 CC BY-SA

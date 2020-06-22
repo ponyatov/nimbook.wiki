@@ -17,4 +17,5 @@ https://github.com/ponyatov/nimos
 ## [[настройка проекта Nim для кросс-компиляции]]
 ## [[multiboot]] загрузчик
 ## [[ldscript]]
+## [[QEMU]] и отладка в [[gdb]]
 ## [[VGA]]

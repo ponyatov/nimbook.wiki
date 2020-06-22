@@ -46,3 +46,5 @@ CROSS = $(CWD)/$(TARGET)
 dirs:
 	mkdir -p $(TMP) $(SRC) $(GZ) $(FWARE) $(CROSS) $(CROSS)/sysroot
 ```
+
+## [[newlib]]

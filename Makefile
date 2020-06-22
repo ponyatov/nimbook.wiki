@@ -1,7 +1,6 @@
 
 .PHONY: all
-all: wiki
-	cp Makefile ../mak.wik
+all:
 
 .PHONY: wiki
 wiki:

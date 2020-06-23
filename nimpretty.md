@@ -1,12 +1,15 @@
 # `nimpretty`
 ## утилита автоформатирования исходного кода на Nim
 
-для автоматического соблюдения стиля кода, желательно поставить запуск в фоне после компилятора
+для автоматического соблюдения стиля кода автоформаттер нужно поставить в правило компиляции:
 
 ```make
-$(MODULE): src/$(MODULE).nim $(MODULE).nimble Makefile
+SRC  = src/metaL.nim
+SRC += src/core.nim
+
+$(MODULE): $(SRC) $(MODULE).nimble Makefile
+	echo $(SRC) | xargs -n1 -P0 nimpretty --indent:2
 	nimble build
-	nimpretty $< &
 ```
 правильно расставляюся отступы, пробелы, запятые, ограничение длины строки и т.п.
 ```sh

@@ -28,6 +28,7 @@ https://github.com/ponyatov/nimbook/wiki
     * [[jester]]
 * [[базы данных]]
   * [[MySQL]]
+    * [[миграция данных]]
   * [[sqlite]]
   * [[PostgreSQL]]
   * [[ODBC]]

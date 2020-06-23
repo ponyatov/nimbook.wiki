@@ -2,7 +2,8 @@
 
 * [[static]]
 * кросс-компиляция
-  * [[ARM9]]
   * [[Cortex-M]]
+  * [[Android]]
+  * [[ARM9]]
 * выбор backend языка
   * [[JS]]

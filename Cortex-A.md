@@ -1,4 +1,5 @@
 # Cortex-A
 
 * [[Raspberry Pi]]
-  * [[BCM2711]]
+  * [[RPi4]]
+    * [[BCM2711]]

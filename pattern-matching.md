@@ -1,3 +1,4 @@
 # pattern matching
 
-https://github.com/andreaferretti/patty
+* https://forum.nim-lang.org/t/401
+* https://github.com/andreaferretti/patty

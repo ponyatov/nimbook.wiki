@@ -13,6 +13,7 @@ https://github.com/ponyatov/nimbook/wiki
 * [[базовый минимум языка]]
   * [[установка транслятора Nim]]
   * [[Hello World]]
+  * [[модули]]
   * [[управление памятью в Nim]]
   * [[особенности ООП]]
     * [[Variant]]-типы (tagged union)

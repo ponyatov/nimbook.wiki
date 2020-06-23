@@ -4,6 +4,7 @@
 * кросс-компиляция
   * [[Cortex-M]]
   * [[Android]]
+  * [[MIPS]]
   * [[ARM9]]
 * выбор backend языка
   * [[JS]]

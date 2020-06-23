@@ -15,6 +15,7 @@ https://github.com/ponyatov/nimbook/wiki
   * [[Hello World]]
   * [[управление памятью в Nim]]
   * [[особенности ООП]]
+    * [[Variant]]-типы (tagged union)
   * [[FFI]] интерфейс с языками Си и JS
   * [[автоматическое форматировние|nimpretty]]
   * [[документирование кода|nimdoc]]

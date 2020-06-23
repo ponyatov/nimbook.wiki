@@ -2,6 +2,10 @@
 
 * Mattias Hager [Let's Explore GUI Options for Nim](https://matthiashager.com/gui-options-for-nim)
 
+## [[ui]]
+
+[Day10: TicTacToe GUI](https://xmonader.github.io/nimdays/day10_tictactoe_gui.html)
+
 ## [[nimx]]
 платформы: Windows, macOS, Linux, *Android*, iOS, **Javascript**
 ## [[nuklear]]

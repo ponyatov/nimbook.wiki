@@ -98,6 +98,7 @@ https://github.com/ponyatov/nimbook/wiki
   * [[GFM]] GitHub Flavoured Markdown
 * [[NimConf]] конференции по языку
   * [[FOSDEM]]
+  * [[habr]]
 
 #### [A curated list of Nimble packages](https://github.com/nim-lang/Nim/wiki/Curated-Packages)
 

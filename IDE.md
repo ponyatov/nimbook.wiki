@@ -2,6 +2,7 @@
 
 https://github.com/nim-lang/Nim/wiki/Editor-Support
 
+* https://github.com/nim-lang/Aporia/
 * [[текстовый редактор]]
 * [[NimboVision]] под ncurses/X11/GDI
 * https://nim-lang.org/nimedit/

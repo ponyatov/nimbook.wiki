@@ -7,4 +7,4 @@ Add
 --gcc.exe:"aarch64-linux-gnu-gcc
 --gcc.linkerexe:"aarch64-linux-gnu-gcc"
 ``` 
-to the commandline
+to the command line

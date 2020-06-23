@@ -4,4 +4,5 @@
 
 * http://microsin.net/adminstuff/hardware/hlk-rm04.html
 
+![](hlkrm04.jpg)
 

@@ -77,6 +77,7 @@ https://github.com/ponyatov/nimbook/wiki
     * [[flex/bison]]
     * [[nimly]]
     * [[binaryparse]]
+    * [[парсер-комбинаторы]]
     * [[парсер Markdown]]
   * [[архитектура интерпретатора]]
   * [[библиотека LLVM]]

@@ -6,3 +6,7 @@
 * https://github.com/ponyatov/nimde
 
 ## https://github.com/Araq/nimedit
+
+## интеграция со сторонними IDE
+
+https://nim-lang.org/docs/idetools.html

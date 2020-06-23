@@ -15,3 +15,8 @@ https://github.com/nim-lang/Nim/wiki/Editor-Support
 * https://nim-lang.org/docs/idetools.html
 * https://github.com/PMunch/nimlsp
 
+## DOS Nafigator
+
+* http://www.dnosp.com
+* https://github.com/OS2World/UTIL-SHELL-DOS-Navigator
+* https://github.com/GrandeMorcego/dos-navigator-3

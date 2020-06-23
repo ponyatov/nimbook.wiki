@@ -98,7 +98,7 @@ https://github.com/ponyatov/nimbook/wiki
 
 #### [A curated list of Nimble packages](https://github.com/nim-lang/Nim/wiki/Curated-Packages)
 
-#### xmoader [Nim Days](https://xmonader.github.io/nimdays/) book
+#### xmonader [Nim Days](https://xmonader.github.io/nimdays/) book
 
 ### *Dominik Picheta* [Nim in Action](https://book.picheta.me)
 

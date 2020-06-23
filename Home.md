@@ -16,6 +16,7 @@ https://github.com/ponyatov/nimbook/wiki
   * [[управление памятью в Nim]]
   * [[особенности ООП]]
     * [[Variant]]-типы (tagged union)
+  * [[pattern matching]]
   * [[FFI]] интерфейс с языками Си и JS
   * [[автоматическое форматировние|nimpretty]]
   * [[документирование кода|nimdoc]]

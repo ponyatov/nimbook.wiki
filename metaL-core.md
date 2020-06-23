@@ -14,3 +14,4 @@ https://github.com/ponyatov/metalcore
 
 ## [[базы знаний]]
 ## [[фреймы]]
+## [[объектный граф]]

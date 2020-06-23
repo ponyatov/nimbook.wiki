@@ -83,6 +83,7 @@ https://github.com/ponyatov/nimbook/wiki
     * [[nimly]]
     * [[binaryparse]]
     * [[парсер-комбинаторы]]
+    * [[PEG]]
     * [[парсер Markdown]]
   * [[архитектура интерпретатора]]
   * [[библиотека LLVM]]

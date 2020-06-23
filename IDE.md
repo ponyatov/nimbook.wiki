@@ -12,4 +12,6 @@ https://github.com/nim-lang/Nim/wiki/Editor-Support
 
 ## интеграция со сторонними IDE
 
-https://nim-lang.org/docs/idetools.html
+* https://nim-lang.org/docs/idetools.html
+* https://github.com/PMunch/nimlsp
+

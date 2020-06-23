@@ -10,7 +10,7 @@ SRC += src/core.nim
 $(MODULE): $(SRC) $(MODULE).nimble Makefile
 	echo $(SRC) | xargs -n1 -P0 nimpretty --indent:2
 	# или для всех .nim файлов
-	find src -type f -regex .+.nim | xargs -n1 -P0 nimpretty --indent:2
+	find src -type f -regex .+.nim$$ | xargs -n1 -P0 nimpretty --indent:2
 	# затем запускаем компиляцию
 	nimble build
 ```

@@ -28,6 +28,8 @@ https://github.com/ponyatov/nimbook/wiki
     * [[JavaScript backend]]
     * [[jester]]
 * [[базы данных]]
+  * [[ORM]]
+    * [[norm]]
   * [[MySQL]]
     * [[миграция данных]]
   * [[sqlite]]

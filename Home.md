@@ -33,6 +33,8 @@ https://github.com/ponyatov/nimbook/wiki
   * [[sqlite]]
   * [[PostgreSQL]]
   * [[ODBC]]
+  * key/value хранилища
+    * [[Redis]]
   * [[GraphQL]]
 * [[GUI]]: графический интерфейс пользователя
   * [[NiGui]]

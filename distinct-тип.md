@@ -1,4 +1,4 @@
-# distinct-типы
+# distinct-тип
 
 https://nim-by-example.github.io/types/distinct/
 

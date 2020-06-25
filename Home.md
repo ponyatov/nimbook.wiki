@@ -1,6 +1,7 @@
 # Язык программирования Nim
 
-https://github.com/ponyatov/nimbook/wiki
+wiki: https://github.com/ponyatov/nimbook/wiki<br>
+patreon: https://www.patreon.com/dponyatov
 
 ```
 (c) <authors> 2020 CC BY-SA

@@ -20,7 +20,7 @@ patreon: https://www.patreon.com/dponyatov
   * [[особенности ООП]]
     * [[alias-тип]]
     * [[distinct-тип]]
-    * [[Variant]]-типы (tagged union)
+    * [[Variant]]-тип (tagged union)
   * [[pattern matching]]
   * [[FFI]] интерфейс с языками Си и JS
   * [[автоматическое форматировние|nimpretty]]

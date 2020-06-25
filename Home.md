@@ -18,8 +18,9 @@ patreon: https://www.patreon.com/dponyatov
   * [[модули]]
   * [[управление памятью в Nim]]
   * [[особенности ООП]]
+    * [[alias-тип]]
+    * [[distinct-тип]]
     * [[Variant]]-типы (tagged union)
-    * [[distinct-типы]]
   * [[pattern matching]]
   * [[FFI]] интерфейс с языками Си и JS
   * [[автоматическое форматировние|nimpretty]]

@@ -1,4 +1,4 @@
-# Variant-типы (tagged union)
+# Variant-тип (tagged union)
 
 `p.74`
 

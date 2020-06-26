@@ -52,6 +52,7 @@ patreon: https://www.patreon.com/dponyatov
   * key/value хранилища
     * [[Redis]]
   * [[GraphQL]]
+  * [[IoDB]] движок потоковой/графовой базы данных для приложений IoT
 * [[GUI]]: графический интерфейс пользователя
   * [[NiGui]]
   * [[NimboVision]] под ncurses/X11/GDI

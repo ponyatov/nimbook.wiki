@@ -7,3 +7,5 @@ https://github.com/ponyatov/iodb
 * http://coding-geek.com/how-databases-work/
 * https://dsf.berkeley.edu/papers/fntdb07-architecture.pdf
 * https://stratos.seas.harvard.edu/files/stratos/files/columnstoresfntdbs.pdf
+* book http://pages.cs.wisc.edu/~dbbook/
+

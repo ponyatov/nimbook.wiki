@@ -1,4 +1,5 @@
-# IoDB
+#  IoDB
+## движок потоковой/графовой базы данных для приложений IoT
 
 https://github.com/ponyatov/iodb
 

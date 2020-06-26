@@ -30,6 +30,7 @@ patreon: https://www.patreon.com/dponyatov
   * [[логирование]]
   * [[pylib]] фишки из Python реализованные на макросах
   * [[Linux-specific]]
+  * [[NimGW]] кросс-компиляция для Windows
 * [[многозадачность и потоки]]
   * [[процесс]]
   * [[поток]]

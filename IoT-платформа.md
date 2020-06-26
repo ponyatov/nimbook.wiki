@@ -1,6 +1,6 @@
 # [[IoT]] платформа
 
-## [[IoN]]
+## [[IoN]] | [[IoDB]]
 
 [Nim should be your language of choice for IoT](https://forum.nim-lang.org/t/5598)
 

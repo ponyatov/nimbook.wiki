@@ -2,4 +2,4 @@
 
 https://github.com/ponyatov/nimgw
 
-## [[NimGW/hello]]
+## [[hello|NimGW/hello]]

@@ -65,8 +65,11 @@ MODULE  = $(notdir $(CWD))
 all: $(MODULE)
 	./$^
 
-$(MODULE): src/$(MODULE).nim $(MODULE).nimble Makefile
-	nimpretty $<
+SRC  = src/$(MODULE).nim
+SRC += src/xmodule.nim
+
+$(MODULE):  $(MODULE).nimble Makefile
+	cat $(SRC) | xargs -n1 -P0 nimpretty --indent:2
 	nimble build
 ```
 

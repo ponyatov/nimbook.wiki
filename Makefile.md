@@ -46,6 +46,11 @@ PORT   ?= 19999
 > использование пробелов -- синтаксическая ошибка
 
 ```make
+NIMBLE = $(HOME)/.nimble/bin/nimble
+NIM    = $(HOME)/.nimble/bin/nim
+```
+
+```make
 # первое правило: по умолчанию, будет использовано при запуске make без параметров
 .PHONY: all
 all: hello

@@ -25,7 +25,7 @@ ponyatov@debian:~$ cd Nim
 ponyatov@debian:~/Nim$ git branch -v
 * devel f926dc53f Add all missing css properties to dom.nim. (#14825)
 ```
-* **создайте собственную именную ветку разработки** в виде `username-hacking` и задейте ёё на свой github-аккаунт:
+* **создайте собственную именную ветку разработки** в виде `username-hacking` и залейте ёё на свой github-аккаунт:
 ```
 ponyatov@debian:~/Nim$ git checkout -b ponyatov-cross
 Переключено на новую ветку «ponyatov-cross»
@@ -67,5 +67,18 @@ ponyatov@debian:~/Nim$ git remote add bb git@bitbucket.org:ponyatov/nim.git
 ponyatov@debian:~/Nim$ git checkout -b ponyatov-shadow
 Переключено на новую ветку «ponyatov-shadow»
 
-
+ponyatov@debian:~/Nim$ git push -v -u bb ponyatov-shadow
+Отправка в git@bitbucket.org:ponyatov/nim.git
+Перечисление объектов: 119052, готово.
+Подсчет объектов: 100% (119052/119052), готово.
+При сжатии изменений используется до 8 потоков
+Сжатие объектов: 100% (26588/26588), готово.
+Запись объектов: 100% (119052/119052), 85.90 MiB | 106.00 KiB/s, готово.
+Всего 119052 (изменения 91607), повторно использовано 119052 (изменения 91607)
+remote: Resolving deltas: 100% (91607/91607), done.
+remote: Checking connectivity: 119052, done.
+To bitbucket.org:ponyatov/nim.git
+ * [new branch]          ponyatov-shadow -> ponyatov-shadow
+Ветка «ponyatov-shadow» отслеживает внешнюю ветку «ponyatov-shadow» из «bb».
+updating local tracking ref 'refs/remotes/bb/ponyatov-shadow'
 ```

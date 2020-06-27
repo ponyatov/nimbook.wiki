@@ -1,4 +1,5 @@
-# little/bigendian
+#  little/bigendian
+## порядок байт в машинном слове, и поддержка реордеринга в Nim
 
 TigorСегодня, в 22:53
 

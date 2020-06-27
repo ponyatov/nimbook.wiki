@@ -1,6 +1,7 @@
 # форк компилятора Nim
 
-https://github.com/nim-lang/compilerdev/
+* https://github.com/nim-lang/compilerdev/
+* [Internals of the Nim Compiler](https://nim-lang.org/docs/intern.html)
 
 Столкнушись с рядом косяков по кросс-компиляции в версии 1.2.4, пришлось сделать собственный форк самого компилятора `nim`, чтобы сделать кое-какие правки специально для использования `nim` *прежде всего как кросс-компилятора*.
 
@@ -58,4 +59,13 @@ ponyatov@debian:~/Nim$ git branch -a
 ...
   remotes/gh/master
 ...
+```
+* для рабочих правок, которые не публикуются, но желательно сохранение промежуточных состояний проекта, и для синхронизации рабочего проекта между несколькими компьютерами я использую shadow-ветки на [bitbucket](https://bitbucket.org/):
+```
+ponyatov@debian:~/Nim$ git remote add bb git@bitbucket.org:ponyatov/nim.git
+
+ponyatov@debian:~/Nim$ git checkout -b ponyatov-shadow
+Переключено на новую ветку «ponyatov-shadow»
+
+
 ```

@@ -110,7 +110,7 @@ updating local tracking ref 'refs/remotes/bb/ponyatov-cross'
 
 https://github.com/nim-lang/csources
 
-Nim написан на Nim. Репозиторий `csources` содержит относительно старую минимальную версию компилятора, оттрансилированную в Си-код, и упакованную в отдельный репозиторий со скриптами сборки для MinGW и GNU gcc. Скрипты сборки сгенерированы автоматически утилитой `tools/niminst`, 
+Nim написан на Nim. Репозиторий `csources` содержит относительно старую минимальную версию компилятора, оттрансилированную в Си-код, и упакованную в отдельный репозиторий со скриптами сборки для MinGW и GNU gcc. Скрипты сборки сгенерированы автоматически утилитой `tools/niminst`, используются наборы из нескольких десятков файлов, с неясными зависимостями. Поскольку сборка bootstrap-компилятора не предполагает кросс-компиляцию (MinGW/Linux?), заморачиваться с написанием cross Makefile пока не планируется.
 
 ```sh
 ~/Nim: make build
@@ -127,4 +127,18 @@ remote: Total 1802 (delta 1542), reused 1387 (delta 1263), pack-reused 0
 Получение объектов: 100% (1802/1802), 8.67 MiB | 624.00 KiB/s, готово.
 Определение изменений: 100% (1542/1542), готово.
 Распаковка файлов: 100% (10876/10876), готово.
+```
+Удачно, но предусмотрена сборка через `csources/makefile`, в том числе мы можем переопределить несколько переменных, управляющих выбором компилятора и его параметров:
+```
+# Nim/Makefile
+bin/koch: csources/makefile
+	cd csources ; CC=$(CC) CFLAGS=-march=native $(MAKE) -j$(CORES)
+```
+```
+cd csources ; CC=x86_64-linux-gnu-gcc CFLAGS=-march=native make -j8
+make[1]: вход в каталог «/home/ponyatov/Nim/csources»
+x86_64-linux-gnu-gcc -march=native -Ic_code -w -O3 -fno-strict-aliasing   -c -o c_code/1_2/stdlib_tables.nim.o c_code/1_2/stdlib_tables.nim.c
+x86_64-linux-gnu-gcc -march=native -Ic_code -w -O3 -fno-strict-aliasing   -c -o c_code/2_2/options.nim.o c_code/2_2/options.nim.c
+x86_64-linux-gnu-gcc -march=native -Ic_code -w -O3 -fno-strict-aliasing   -c -o c_code/2_2/extccomp.nim.o c_code/2_2/extccomp.nim.c
+x86_64-linux-gnu-gcc -march=native -Ic_code -w -O3 -fno-strict-aliasing   -c -o c_code/2_2/commands.nim.o c_code/2_2/commands.nim.c
 ```

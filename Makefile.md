@@ -2,6 +2,8 @@
 
 [GNU `make` Программа управления компиляцией](https://www.sao.ru/hq/sts/linux/doc/infocity/GNU_Make_3-79_russian_manual.html)
 
+* IEEE Std 1003.1-2017 [`make` tool official specification](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/make.html)
+
 ## использование утилиты GNU `make`
 
 * `make` позволяет задать группам shell-комманд имена, запускать их по этому имени, и использовать подстановочные переменные

@@ -82,3 +82,21 @@ To bitbucket.org:ponyatov/nim.git
 Ветка «ponyatov-shadow» отслеживает внешнюю ветку «ponyatov-shadow» из «bb».
 updating local tracking ref 'refs/remotes/bb/ponyatov-shadow'
 ```
+сохранить `-cross` ветку тоже не помешает:
+```
+ponyatov@debian:~/Nim$ git checkout ponyatov-cross
+Переключено на ветку «ponyatov-cross»
+Ваша ветка обновлена в соответствии с «gh/ponyatov-cross».
+
+ponyatov@debian:~/Nim$ git push -v bb ponyatov-cross
+Отправка в git@bitbucket.org:ponyatov/nim.git
+Всего 0 (изменения 0), повторно использовано 0 (изменения 0)
+remote: 
+remote: Create pull request for ponyatov-cross:
+remote:   https://bitbucket.org/ponyatov/nim/pull-requests/new?source=ponyatov-cross&t=1
+remote: 
+To bitbucket.org:ponyatov/nim.git
+ * [new branch]          ponyatov-cross -> ponyatov-cross
+updating local tracking ref 'refs/remotes/bb/ponyatov-cross'
+```
+

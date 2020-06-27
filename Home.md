@@ -33,6 +33,7 @@ patreon: https://www.patreon.com/dponyatov
   * [[pylib]] фишки из Python реализованные на макросах
   * [[Linux-specific]]
   * [[NimGW]] кросс-компиляция для Windows
+  * [[tcc]] ускорение компиляции до 20x
 * [[многозадачность и потоки]]
   * [[процесс]]
   * [[поток]]

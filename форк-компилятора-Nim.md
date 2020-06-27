@@ -100,3 +100,25 @@ To bitbucket.org:ponyatov/nim.git
 updating local tracking ref 'refs/remotes/bb/ponyatov-cross'
 ```
 
+## bootstrap-версия компилятора для раскрутки
+
+https://github.com/nim-lang/csources
+
+Nim написан на Nim. Репозиторий `csources` содержит относительно старую минимальную версию компилятора, оттрансилированную в Си-код, и упакованную в отдельный репозиторий со скриптами сборки для MinGW и GNU gcc. Скрипты сборки сгенерированы автоматически утилитой `tools/niminst`, 
+
+```sh
+~/Nim: make build
+```
+```
+git clone -v --depth 1 https://github.com/nim-lang/csources.git
+Клонирование в «csources»…
+POST git-upload-pack (180 bytes)
+POST git-upload-pack (189 bytes)
+remote: Enumerating objects: 1802, done.
+remote: Counting objects: 100% (1802/1802), done.
+remote: Compressing objects: 100% (537/537), done.
+remote: Total 1802 (delta 1542), reused 1387 (delta 1263), pack-reused 0
+Получение объектов: 100% (1802/1802), 8.67 MiB | 624.00 KiB/s, готово.
+Определение изменений: 100% (1542/1542), готово.
+Распаковка файлов: 100% (10876/10876), готово.
+```

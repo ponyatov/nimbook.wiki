@@ -18,6 +18,7 @@ patreon: https://www.patreon.com/dponyatov
   * [[модули]]
   * [[управление памятью в Nim]]
   * [[особенности ООП]]
+    * [[наследование]]
     * [[alias-тип]]
     * [[distinct-тип]]
     * [[Variant]]-тип (tagged union)

@@ -1,5 +1,7 @@
 # форк компилятора Nim
 
+https://github.com/nim-lang/compilerdev/
+
 Столкнушись с рядом косяков по кросс-компиляции в версии 1.2.4, пришлось сделать собственный форк самого компилятора `nim`, чтобы сделать кое-какие правки специально для использования `nim` *прежде всего как кросс-компилятора*.
 
 Здесь будет описано, как удобно организовать проект, и какие есть тонкости в коде, тестировании, и взаимодействии с основной командой разработки. 
@@ -21,5 +23,39 @@ remote: Total 125051 (delta 0), reused 0 (delta 0), pack-reused 125051
 ponyatov@debian:~$ cd Nim
 ponyatov@debian:~/Nim$ git branch -v
 * devel f926dc53f Add all missing css properties to dom.nim. (#14825)
-ponyatov@debian:~/Nim$ 
+```
+* **создайте собственную именную ветку разработки** в виде `username-hacking` и задейте ёё на свой github-аккаунт:
+```
+ponyatov@debian:~/Nim$ git checkout -b ponyatov-cross
+Переключено на новую ветку «ponyatov-cross»
+
+ponyatov@debian:~/Nim$ git push -v -u gh ponyatov-cross
+Отправка в git@github.com:ponyatov/Nim.git
+Всего 0 (изменения 0), повторно использовано 0 (изменения 0)
+remote: 
+remote: Create a pull request for 'ponyatov-cross' on GitHub by visiting:
+remote:      https://github.com/ponyatov/Nim/pull/new/ponyatov-cross
+remote: 
+To github.com:ponyatov/Nim.git
+ * [new branch]          ponyatov-cross -> ponyatov-cross
+updating local tracking ref 'refs/remotes/gh/ponyatov-cross'
+Ветка «ponyatov-cross» отслеживает внешнюю ветку «ponyatov-cross» из «gh».
+updating local tracking ref 'refs/remotes/gh/ponyatov-cross'
+
+ponyatov@debian:~/Nim$ git remote -v
+gh      git@github.com:ponyatov/Nim.git (fetch)
+gh      git@github.com:ponyatov/Nim.git (push)
+
+ponyatov@debian:~/Nim$ git branch -a
+  devel
+* ponyatov-cross
+  remotes/gh/HEAD -> gh/devel
+  remotes/gh/allow_vm_in_nkRecWhen
+  remotes/gh/araq-adapt
+  remotes/gh/araq-async-refactoring
+...
+  remotes/gh/devel
+...
+  remotes/gh/master
+...
 ```

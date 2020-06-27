@@ -1,6 +1,8 @@
 #  little/bigendian
 ## порядок байт в машинном слове, и поддержка реордеринга в Nim
 
+https://nim-lang.org/docs/endians.html
+
 TigorСегодня, в 22:53
 
 Превосходно

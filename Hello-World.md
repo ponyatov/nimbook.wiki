@@ -37,7 +37,7 @@ requires "nim >= 1.2.0"
 requires "ncurses"
 ```
 
-## [[Makefile]]
+## `Makefile`
 
 ```make
 CWD     = $(CURDIR)

@@ -37,6 +37,20 @@ requires "nim >= 1.2.0"
 requires "ncurses"
 ```
 
+## [[Makefile]]
+
+```make
+CWD     = $(CURDIR)
+MODULE  = $(shell echo $(notdir $(CWD)) | tr "[:upper:]" "[:lower:]" )
+
+SRC  = src/$(MODULE).nim
+SRC += src/extra.nim
+
+$(MODULE): $(SRC) $(MODULE).nimble src/nim.cfg Makefile
+	echo $(SRC) | xargs -n1 -P0 nimpretty --indent:2
+	nimble --cc:tcc build
+```
+
 ## `src/hello.nim`
 
 ```nim

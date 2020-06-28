@@ -74,5 +74,12 @@ proc main =
 
 when isMainModule: main()
 ```
+```
+./nyp nyp.py nyp.ini
+[2020-06-28 11:11:37] - INFO: argv[0] = </home/ponyatov/nimbook/nyp/nyp>
+[2020-06-28 11:11:37] - INFO: argv[1] = <nyp.py>
+[2020-06-28 11:11:37] - INFO: argv[2] = <nyp.ini>
+[2020-06-28 11:11:37] - DEBUG: mmap nyp.py
+```
 
 [[логирование]]

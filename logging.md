@@ -1,4 +1,4 @@
-# логирование
+# `logging` запись логов
 
 https://nim-lang.org/docs/logging.html
 

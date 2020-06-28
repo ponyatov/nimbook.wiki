@@ -34,6 +34,7 @@ patreon: https://www.patreon.com/dponyatov
   * [[Linux-specific]]
   * [[NimGW]] кросс-компиляция для Windows
   * [[tcc]] ускорение компиляции до 10x
+  * [[nyp]] Nim Yield Prolog
 * [[многозадачность и потоки]]
   * [[процесс]]
   * [[поток]]

@@ -44,4 +44,21 @@ when isMainModule:
   echo("Hello, World!")
 ```
 
+## шаблон приложения с логированием и вводом параметров командной строки
+
+```nim
+import logging
+let log = newConsoleLogger(fmtStr = "[$date $time] - $levelname: ")
+addHandler(log)
+
+import os
+
+proc main =
+  let argv = @[os.getAppFilename()] & os.commandLineParams()
+  for i in pairs(argv):
+    info "argv[", i.key, "] = <", i.val, ">"
+
+when isMainModule: main()
+```
+
 [[логирование]]

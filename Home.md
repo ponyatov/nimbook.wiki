@@ -29,7 +29,7 @@ patreon: https://www.patreon.com/dponyatov
   * настройки компиляции в [[nim.cfg]]
   * [[little/bigendian|endian]] порядок байт в машинном слове
 * [[наиболее часто используемые модули]]
-  * [[логирование]]
+  * [[logging]]
   * [[pylib]] фишки из Python реализованные на макросах
   * [[Linux-specific]]
   * [[NimGW]] кросс-компиляция для Windows

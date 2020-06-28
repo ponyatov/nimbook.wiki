@@ -8,10 +8,15 @@ https://nim-lang.org/docs/logging.html
 ```nim
 import logging
 let log = newConsoleLogger(fmtStr = "[$date $time] - $levelname: ")
+addHandler(log)
+
+import os
 
 when isMainModule:
-  echo("Hello, World!")
-  addHandler(log)
+  # addHandler(logger)
+  for i in 0..paramCount():
+    info "argv[", i, "] = <", $os.paramStr(i), ">"
+    debug i
   log.log(lvlInfo, "info")
   log.log(lvlDebug, "debug")
 ```
@@ -37,3 +42,7 @@ Level = enum
   lvlFatal,                   ## фатальная ошибка
   lvlNone                     ## логирование полностью отключено
 ```
+
+аналогично, в модуле `logging` заданы несколько функций в дополнение к простому `echo`, выводящие сообщения в лог с нужным форматированием:
+
+* `debug` `info` `warn` `error` `fatal`

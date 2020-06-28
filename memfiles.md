@@ -16,3 +16,12 @@ type MemSlice = object
   data*: pointer ## указатель на область памяти (внутри MemFile)
   size*: int     ## размер области, байт
 ```
+потоковая обёртка для побайтового чтения
+```nim
+type
+  MemMapFileStream = ref MemMapFileStreamObj
+  MemMapFileStreamObj = object of Stream
+    mf: MemFile
+    mode: FileMode   ## режим доступа к файлу
+    pos: ByteAddress ## указатель чтения
+```

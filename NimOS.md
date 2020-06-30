@@ -9,6 +9,7 @@ https://github.com/ponyatov/nimos
 * https://www.osnews.com/story/28540/kernel-written-in-nim/
 * https://github.com/ckkashyap/nim-xv6
   * https://ru.wikipedia.org/wiki/Xv6 xv6 — современная реализация 6-й версии операционной системы UNIX для архитектуры x86, написанная на ANSI C
+* https://github.com/samanthadoran/Mero
 
 Если вам слишком интересно низкоуровневое программирование, постарайтесь обойтись без создания собственной [[bare metal|bare metal x86]] системы целиком, для этого есть несколько возможностей, не требующих таких больших и непродуктивных усилий:
 * драйверы, модули ядра

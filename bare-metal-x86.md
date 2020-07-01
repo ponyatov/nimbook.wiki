@@ -15,6 +15,7 @@ https://github.com/ponyatov/nimos
 
 ## [[сборка кросс-компилятора i486-elf]]
 
+* CS107e [Guide to Bare Metal Programming with GCC](http://cs107e.github.io/guides/gcc/)
 * [[GNU toolchain]]
 
 ## [[настройка проекта Nim для кросс-компиляции]]

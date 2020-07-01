@@ -14,6 +14,9 @@ https://github.com/ponyatov/nimos
 * Вегнер, В.А.; Крутяков, А.Ю.; Серегин, В.В. [Аппаратура ПК и ее программирование. IBM PC/XT/AT и PC/2](https://www.ozon.ru/context/detail/id/165461332/)
 
 ## [[сборка кросс-компилятора i486-elf]]
+
+* [[GNU toolchain]]
+
 ## [[настройка проекта Nim для кросс-компиляции]]
 ## [[multiboot]] загрузчик
 ## [[ldscript]]

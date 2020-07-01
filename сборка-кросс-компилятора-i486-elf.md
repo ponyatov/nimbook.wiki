@@ -1,5 +1,8 @@
 # сборка кросс-компилятора `i486-elf`
 
+* CS107e [Guide to Bare Metal Programming with GCC](http://cs107e.github.io/guides/gcc/)
+* [[GNU toolchain]]
+
 ```sh
 ~$ git clone -o gh https://github.com/ponyatov/nimos ; cd nimos
 ~/nimos$ make cross

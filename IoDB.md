@@ -10,3 +10,5 @@ https://github.com/ponyatov/iodb
 * Raghu Ramakrishnan, Johannes Gehrke **Database Management Systems** http://pages.cs.wisc.edu/~dbbook/
 *  Hector Garcia-Molina, Jeff Ullman, Jennifer Widom **Database Systems: The Complete Book** http://infolab.stanford.edu/~ullman/dscb.html
 * https://erlang.org/doc/man/mnesia.html
+* https://github.com/h3rald/litestore
+* https://github.com/enthus1ast/flatdb

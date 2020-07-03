@@ -9,3 +9,4 @@ https://github.com/ponyatov/iodb
 * https://stratos.seas.harvard.edu/files/stratos/files/columnstoresfntdbs.pdf
 * Raghu Ramakrishnan, Johannes Gehrke **Database Management Systems** http://pages.cs.wisc.edu/~dbbook/
 *  Hector Garcia-Molina, Jeff Ullman, Jennifer Widom **Database Systems: The Complete Book** http://infolab.stanford.edu/~ullman/dscb.html
+* https://erlang.org/doc/man/mnesia.html

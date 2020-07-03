@@ -4,6 +4,10 @@
 
 Для компиляции на устройстве требуется версия Xcode 2.5 для PowerPC: файл образа диска `xcode25_8m2558_developerdvd.dmg`
 
+## XCode 3.1
+
+* https://github.com/devernay/xcodelegacy
+
 ## Установка в эмулятор QEMU
 
 * https://github.com/ponyatov/nimbook/tree/master/macG4

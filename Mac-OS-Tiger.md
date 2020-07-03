@@ -7,7 +7,7 @@
 ## XCode 3.1
 
 * https://github.com/devernay/xcodelegacy
-  * [XCode 2.5](https://download.developer.apple.com/Developer_Tools/xcode_2.5_developer_tools/xcode25_8m2558_developerdvd.dmg)
+  * [XCode 2.5](https://download.developer.apple.com/Developer_Tools/xcode_2.5_developer_tools/xcode25_8m2558_developerdvd.dmg) @ https://developer.apple.com/download/more/
   * [XCode 3.2.6](https://developer.apple.com/devcenter/download.action?path=/Developer_Tools/xcode_3.2.6_and_ios_sdk_4.3__final/xcode_3.2.6_and_ios_sdk_4.3.dmg) Leopard-only
 
 ## Установка в эмулятор QEMU

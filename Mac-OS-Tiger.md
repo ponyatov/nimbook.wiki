@@ -7,6 +7,7 @@
 ## XCode 3.1
 
 * https://github.com/devernay/xcodelegacy
+  * [XCode 3.2.6](https://developer.apple.com/devcenter/download.action?path=/Developer_Tools/xcode_3.2.6_and_ios_sdk_4.3__final/xcode_3.2.6_and_ios_sdk_4.3.dmg) @ developer.apple.com
 
 ## Установка в эмулятор QEMU
 

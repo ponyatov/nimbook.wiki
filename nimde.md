@@ -1,4 +1,4 @@
 #  `nimde`
-## Generic text console IDE written in Nim lang
+## Универсальная IDE для текстовой консоли
 
 https://github.com/ponyatov/nimde

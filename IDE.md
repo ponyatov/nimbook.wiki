@@ -20,3 +20,5 @@ https://github.com/nim-lang/Nim/wiki/Editor-Support
 * http://www.dnosp.com
 * https://github.com/OS2World/UTIL-SHELL-DOS-Navigator
 * https://github.com/GrandeMorcego/dos-navigator-3
+
+## [[nimde]]

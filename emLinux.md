@@ -11,3 +11,19 @@ https://github.com/ponyatov/metaL/tree/master/emlinux
 
 ***
 реализовано как метапакет для [[metaL]], поэтому возможна кастомизация через наследование и переопределение
+
+## Установка
+
+```sh
+$ git clone -o gh https://github.com/ponyatov/metaL.git
+$ cd metaL/emlinux
+$ make
+$ make emu
+```
+
+* `make dirs` создать структуру каталогов
+* `make gz` закачка необходимых пакетов исходного кода (пока только [[Buildroot]])
+* `make build` полная пересборка с `distclean`
+* `make rebuild` пересборка после изменения конфигурации
+* `make emu` запуск в эмуляторе [[QEMU]]
+

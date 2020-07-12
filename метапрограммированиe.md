@@ -44,5 +44,7 @@ https://wasm.in/blogs/meta-programmirovanie-nim-i-obfuskacija.706
   - ориентация на обобщенное представление знаний, объединяющее данные и способы их обработки (программы, алгоритмы)
     - значительно уменьшает объем и сложность legacy кода, требующего модификации (ядро системы не изменяется, при изменении требований переписывается только высокоуровневая DSL-часть)
 
+#### Ссылки
+
 * [[gsl]] @ https://github.com/imatix/gsl
 * https://www.zuehlke.com/blog/en/code-generation-meta-programming-in-embedded-software/

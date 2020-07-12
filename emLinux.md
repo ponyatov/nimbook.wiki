@@ -17,8 +17,8 @@ https://github.com/ponyatov/metaL/tree/master/emlinux
 ```sh
 $ git clone -o gh https://github.com/ponyatov/metaL.git
 $ cd metaL/emlinux
-$ make
-$ make emu
+~/metaL/emlinux$ make
+~/metaL/emlinux$ make emu
 ```
 
 * `make dirs` создать структуру каталогов
@@ -26,4 +26,17 @@ $ make emu
 * `make build` полная пересборка с `distclean`
 * `make rebuild` пересборка после изменения конфигурации
 * `make emu` запуск в эмуляторе [[QEMU]]
+
+## Опции сборки
+
+```sh
+~/metaL/emlinux$ make APP=console HW=qemu386
+```
+
+* `APP=`
+  * `console` минимальная консольная система
+  * `desktop` графическая система уровня Win95 (браузер и полтора блокнота)
+  * `web` web/application сервер
+* `HW=`
+  * `qemu386` запуск в эмуляторе
 

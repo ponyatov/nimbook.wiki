@@ -1,5 +1,7 @@
 # библиотека SDL
 
+https://github.com/nim-lang/sdl2
+
 * 2D video
   * интеграция с оконной системой
   * шрифты

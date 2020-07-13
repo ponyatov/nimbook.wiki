@@ -14,3 +14,6 @@ https://github.com/ponyatov/metaL
 * Nim: генерация кода для компиляции в самодостаточные бинарные файлы
   * в перспективе -- портирование ядра интерпретатора `metaL` и использование собственного синтаксиса вместо Python
 
+### Links
+
+* https://web.archive.org/web/20050220100913/http://pyre.third-bit.com/pipermail/extprog/2005-January/000019.html

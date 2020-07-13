@@ -17,3 +17,4 @@ https://github.com/ponyatov/metaL
 ### Links
 
 * https://web.archive.org/web/20050220100913/http://pyre.third-bit.com/pipermail/extprog/2005-January/000019.html
+  * https://web.archive.org/web/20050208003056/http://www.meta-language.net/documentation.html

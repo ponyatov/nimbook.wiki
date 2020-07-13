@@ -26,3 +26,7 @@ https://support.apple.com/kb/sp65
 * Видеовыход DVI-I, оригинальный переходник на VGA в комплекте
 * Блок питания внешний 85W A1105
 * Операционная система Mac OS X 10.4.11 Tiger, возможна установка Mac OS 9 или обновление до Mac OS X 10.5.8 Leopard
+
+#### Links
+
+* https://www.ibm.com/developerworks/ru/library/pa-madmac1/index.html

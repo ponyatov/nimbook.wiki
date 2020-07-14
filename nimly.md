@@ -5,9 +5,33 @@ https://github.com/loloiccl/nimly
 
 Библиотека `nimly` обеспечиваюет функционал lex/yacc для написания парсеров разнообразных синтаксисов для ввода данных в ASCII формате. Она работает в режиме компиляции языка Nim, поэтому не требует использования внешних утилит и дополнительных вызовов.
 
+### тип токена
+
+```nim
+import nimly, patty
+
+variant Token:
+  tIGNORE
+  tHOST
+  tPORT
+  tNUM(num: int)
+  tIP(ip: string)
+  tSYM(sym: string)
+```
+
 ### макрос `niml`
 
 создает *лексер*: часть парсера, который объединяет отдельные символ в *токены*, имеющие строкое значение, тип (и информацию о строке и имени файла)
+
+```nim
+niml lexer[Token]:
+  r"-h|--host": tHOST()
+  r"-p|--port": tPORT()
+  r"\d+": tNUM(parseInt(token.token))
+  r"(\d+\.){3}\d+": tIP(token.token)
+  r"(\w|\.)+": tSYM(token.token)
+  r"\s+": tIGNORE()
+```
 
 метасимволы в регуляных выражениях:
 

@@ -13,25 +13,25 @@ https://github.com/loloiccl/nimly
 
 |||
 |-|-|
-| `\` | escape character |
-| `.` | match with any charactor |
-| `[` | start of character class |
-| `|` | means or |
-| `(` | start of subpattern |
-| `)` | end of subpattern |
-| `?` | 0 or 1 times quantifier |
-| `*` | 0 or more times quantifire |
-| `+` | 1 or more times quantifire |
-| `{` | {n,m} is n or more and m or less times quantifire |
+| `\` | escape-префикс ( `\t` `\n` ) |
+| `.` | соответствует любому символу |
+| `[` | начало класса (группы) |
+| `|` | или |
+| `(` | начало вложенного regex |
+| `)` | конец вложенного шаблона |
+| `?` | 0 или 1 раз |
+| `*` | 0+ раз |
+| `+` | 1+ раз |
+| `{` | `{n,m}` от n до m раз |
 
 метасимволы в `[ ]` группах:
 
 |||
 |-|-|
-| `\` | escape character |
-| `^` | negate character (only in first position) |
-| `]` | end of this class |
-| `-` | specify character range (.. can be used instead of this) |
+| `\` | escape-префикс |
+| `^` | инверсия (только в начальной позиции) |
+| `]` | конец класса |
+| `-` | диапазон (может использоваться `..` ) |
 
 короткие аналоги наборам символов:
 

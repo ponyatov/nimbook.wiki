@@ -4,7 +4,7 @@
 
 |||
 |-|-|
-|SoC|Broadcom BCM2837B0
+|SoC|Broadcom [[BCM2837B0]]
 ||Cortex-A53 64-bit 4x 1.4GHz
 || Улучшенное управление температурой и производительностью
 |RAM|1GB LPDDR2 SDRAM

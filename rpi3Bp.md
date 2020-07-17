@@ -7,6 +7,7 @@
 |SoC|Broadcom [[BCM2837B0]]
 ||Cortex-A53 64-bit 4x 1.4GHz
 || Улучшенное управление температурой и производительностью
+|GPU|VideoCore IV с OpenGL ES 1.1, 2.0
 |RAM|1GB LPDDR2 SDRAM
 ||Cypress CYW43455
 |WiFi|IEEE 802.11 b/g/n/ac 2.4GHz/5GHz

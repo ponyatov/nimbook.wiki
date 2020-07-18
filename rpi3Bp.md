@@ -4,7 +4,7 @@
 
 |||
 |-|-|
-|SoC|Broadcom [[BCM2837B0]]
+|SoC|Broadcom [[BCM2837]]B0
 ||Cortex-A53 64-bit 4x 1.4GHz
 || Улучшенное управление температурой и производительностью
 |GPU|VideoCore IV с OpenGL ES 1.1, 2.0

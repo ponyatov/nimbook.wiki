@@ -2,7 +2,7 @@
 
 https://en.wikipedia.org/wiki/Raspberry_Pi
 
-## [[rpiGPIO]]
+#### [[rpiGPIO]]
 ## [[rpi3Bp]]
 ### [[BCM2837]]
 ## [[rpi4]]

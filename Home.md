@@ -93,7 +93,7 @@ patreon: https://www.patreon.com/dponyatov
 * [[разработка для IoT и встраиваемых систем]]
   * [[Cortex-M]] | [[ARM9]]
   * [[PowerPC]] @ [[Mac Mini G4]] | [[Mac OS Tiger]]
-  * [[ARM]]/[[[[Cortex-A]] @ [[Raspberry Pi]]
+  * [[ARM]]/[[Cortex-A]] @ [[Raspberry Pi]]
   * [[IoT-платформа]]
 * [[ЦОС]] цифровая обработка сигналов
   * [[тонкости раскрутки циклов на многоядерных процесорах]]

@@ -16,3 +16,5 @@
 ||300 Мб/сек
 ||(Gigabit Ethernet over USB 2.0)
 |питание|5В, 2.5А
+
+![](rpi3Bp.png)

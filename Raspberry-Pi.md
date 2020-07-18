@@ -2,7 +2,8 @@
 
 https://en.wikipedia.org/wiki/Raspberry_Pi
 
-## [[RPi4]]
-
-[[BCM2711]]
+## [[rpi3Bp]]
+### [[BCM2837]]
+## [[rpi4]]
+### [[BCM2711]]
 

@@ -1,6 +1,6 @@
 # Raspberry Pi GPIO
 
-### rpi3/4 
+### rpi3/4 40 pins 
 
 [Raspberry Pi B+ Pinout Leaf](https://github.com/splitbrain/rpibplusleaf)
 

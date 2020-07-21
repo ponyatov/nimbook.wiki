@@ -11,6 +11,7 @@ https://github.com/ponyatov/nwm
 see also
 
 * отладка через [[Xephyr]]
+* https://peterme.net/tinywm-implementation-in-nim.html
 * https://github.com/avahe-kellenberger/nimdow
 
 ***

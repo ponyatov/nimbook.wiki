@@ -15,4 +15,7 @@ see also
 
 ***
 
+* https://jvns.ca/blog/2019/11/25/challenge--make-a-bouncy-window-manager/
+  * https://jvns.ca/blog/2019/12/03/solutions-to-the-tiny-window-manager-challenge/
+* http://incise.org/tinywm.html
 * https://jichu4n.com/posts/how-x-window-managers-work-and-how-to-write-one-part-i/

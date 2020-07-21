@@ -8,6 +8,10 @@ https://github.com/ponyatov/nwm
 * минималистичный, с минимум внешних зависимостей
 * конфигурирование через рекомпиляцию, без .ini файлов
 
+see also
+
+* https://github.com/avahe-kellenberger/nimdow
+
 ***
 
 * https://jichu4n.com/posts/how-x-window-managers-work-and-how-to-write-one-part-i/

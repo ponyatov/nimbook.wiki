@@ -10,7 +10,7 @@ https://github.com/ponyatov/nwm
 
 see also
 
-* отладка через [[Xnest]]
+* отладка через [[Xephyr]]
 * https://github.com/avahe-kellenberger/nimdow
 
 ***

@@ -8,6 +8,7 @@
 * является одним из "видеодрайверов" библиотеки [[NimboVision]] для построения оконных интерфейсов (на текстовой консоли)
 
 ### Ссылки
+* https://github.com/johnnovak/illwill
 #### `libncurses`
 * http://www.cs.ukzn.ac.za/~hughm/os/notes/ncurses.html
 * https://www.tldp.org/HOWTO/html_single/NCURSES-Programming-HOWTO/
